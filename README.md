@@ -1,129 +1,74 @@
-<!--
-<h2 align="center">
-  Welcome to Osama Maree World!
-  <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28">
-</h2>
--->
+<h1 align="center">Hi, I'm Osama Maree 👋</h1>
 
-<!--
 <p align="center">
-  <a href="https://github.com/osama-maree"><img src="https://readme-typing-svg.herokuapp.com/?lines=Self%20Taught%20Programmer;Front%20End%20Developer;1.5%2B%20years%20of%20coding%20experience;Always%20learning%20new%20things&center=true&width=380&height=45"></a>
-</p>
-
- -->
-<a href="https://komarev.com/ghpvc/?username=osama-maree">
-  <img align="right" src="https://komarev.com/ghpvc/?username=alsiam&label=Visitors&color=0e75b6&style=flat" alt="Profile visitor" />
-</a>
-
-<!-- Intro  -->
-<h3 align="center">
-        <samp>&gt; Hey There!, I am
-                <b><a target="_blank" href="https://osama-maree-portfolio.vercel.app/">Osama Maree</a></b>
-        </samp>
-</h3>
-
-
-<p align="center"> 
-  <samp>
-    <a href="https://www.google.com/search?q=Osama+Maree">「 Google Me 」</a>
-    <br>
-    「 I am a full stack web application developer from <b>Palestine</b> 」
-    <br>
-    <br>
-  </samp>
+  <b>Software QA Engineer · Test Automation · AI Tooling (MCP)</b><br/>
+  I build test automation that teams can trust, and the tooling that connects AI models to real systems.
 </p>
 
 <p align="center">
- <a href="https://osama-maree-dev.vercel.app/" target="blank">
-  <img src="https://img.shields.io/badge/Website-DC143C?style=for-the-badge&logo=medium&logoColor=white" alt="osama" />
- </a>
- <a href="https://www.linkedin.com/in/osama-maree-7996b3239/" target="_blank">
-  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="osama"/>
- </a>
- <!-- <a href="https://dev.to/alsiam" target="_blank">
-  <img src="https://img.shields.io/badge/dev.to-0A0A0A?style=for-the-badge&logo=dev.to&logoColor=white" alt="alsiam" />
- </a> -->
- <a href="https://osama-maree-portfolio.vercel.app/" target="_blank">
-  <img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" />
- </a>
- <a href="https://www.instagram.com/osama._.mahmoud/" target="_blank">
-  <img src="https://img.shields.io/badge/Instagram-fe4164?style=for-the-badge&logo=instagram&logoColor=white" alt="alsiam" />
- </a> 
- <a href="https://www.facebook.com/profile.php?id=100070606794397" target="_blank">
-  <img src="https://img.shields.io/badge/Facebook-20BEFF?&style=for-the-badge&logo=facebook&logoColor=white" alt="alsiam"  />
-  </a> 
+  <a href="https://www.linkedin.com/in/osama-maree-7996b3239/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://osama-maree-dev.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+  <a href="mailto:osamamarei2001@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://leetcode.com/Osama-Maree/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/></a>
 </p>
-<br />
 
-<!-- About Section -->
- # About me
- 
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=osama-maree&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views"/>
+</p>
+
+---
+
+### About me
+
+- 🧪 **Software Engineer at [Foothill Technology Solutions](https://github.com/FoothillSolutions)** since 2024, working on QA, test automation and frontend.
+- ✅ I write **E2E tests with Cypress and TypeScript**, automate **REST API tests**, and keep regression suites running in **CI/CD**.
+- 🤖 I build **Model Context Protocol (MCP)** integrations and AI workflows, such as one that turns Jira tickets into implementation plans.
+- 🎥 I teach data structures, OOP, design patterns and algorithms in Arabic on [my YouTube channel](https://www.youtube.com/@osamamaree).
+- 🎓 B.Sc. in Computer Systems Engineering from Palestine Technical University – Kadoorie.
+- 📍 Based in Salfeet, Palestine. I speak Arabic and English.
+
+### Tech stack
+
+**Languages**<br/>
+<img src="https://skillicons.dev/icons?i=ts,js,py,java,cpp" alt="TypeScript, JavaScript, Python, Java, C++"/>
+
+**Testing and QA**<br/>
+<img src="https://skillicons.dev/icons?i=cypress,jest,postman" alt="Cypress, Jest, Postman"/>
+
+**Frontend**<br/>
+<img src="https://skillicons.dev/icons?i=react,redux,mui,tailwind,bootstrap,html,css" alt="React, Redux, MUI, Tailwind, Bootstrap, HTML, CSS"/>
+
+**Backend and data**<br/>
+<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,graphql,mongodb,sequelize" alt="Node.js, Express, FastAPI, GraphQL, MongoDB, Sequelize"/>
+
+**Tools and DevOps**<br/>
+<img src="https://skillicons.dev/icons?i=git,github,githubactions,docker,vercel,vscode" alt="Git, GitHub, GitHub Actions, Docker, Vercel, VS Code"/>
+
+**AI**<br/>
+<img src="https://img.shields.io/badge/Model_Context_Protocol-000000?style=for-the-badge&logoColor=white" alt="Model Context Protocol"/>
+<img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangGraph"/>
+<img src="https://img.shields.io/badge/Prompt_Engineering-6B46C1?style=for-the-badge" alt="Prompt Engineering"/>
+
+### Featured projects
+
+| Project | What it is | Stack |
+| --- | --- | --- |
+| [**agent-egress-gateway**](https://github.com/osama-maree/agent-egress-gateway) | AI agent code runs in a sandbox with no network and no secrets. A gateway checks every outgoing request against an allowlist and adds the credential itself, so the agent can use GitHub and an MCP server without ever seeing the keys. | Python, FastAPI, aiohttp, MCP, LangGraph, React, TypeScript, Docker, Cypress |
+| [**Travel and Accommodation Booking Platform**](https://github.com/osama-maree/Travel-and-Accommodation-Booking-Platform) | Hotel search and booking app with separate user and admin flows. My final project from the Foothill internship. | React, TypeScript |
+| [**Palestinian Land Registry (Tabou)**](https://github.com/osama-maree/graduation-project) | Graduation project (team): a web platform where citizens submit and track land transactions, and employees and admins process them. | React, Redux Toolkit, MUI, Node.js, Express, MongoDB |
+| [**Bank Management REST API**](https://github.com/osama-maree/Api-Bank) | Banking API with JWT authentication, role-based access for three roles, validation and pagination. | Node.js, Express, MongoDB |
+
 <p>
- <img align="right" width="350" src="/assets/programmer.gif" alt="Coding gif" />
-  
- ✌️ &emsp; Enjoy to do programming and sharing knowledge <br/><br/>
- ❤️ &emsp; Love to writing code and learning new features<br/><br/>
- 📧 &emsp; Reach me anytime: osamamarei2001@gmail.com<br/><br/>
- 💬 &emsp; Ask me about anything discord: osamamaree
-
+  <a href="https://github.com/osama-maree?tab=repositories"><img src="https://img.shields.io/badge/All_repositories-2962FF?style=for-the-badge&logo=github&logoColor=white" alt="All repositories"/></a>
+  <a href="https://www.youtube.com/playlist?list=PLV6N0id9zWHR-UuWR3iTCzERfri4qXhf0"><img src="https://img.shields.io/badge/My_YouTube_lessons_(Arabic)-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="My YouTube lessons in Arabic on data structures, OOP, design patterns and algorithms"/></a>
 </p>
 
-<br/>
-<br/>
-<br/>
-
-## Use To Code
-
-![Javascript](https://img.shields.io/badge/Javascript-F0DB4F?style=for-the-badge&labelColor=black&logo=javascript&logoColor=F0DB4F)
-![Typescript](https://img.shields.io/badge/Typescript-007acc?style=for-the-badge&labelColor=black&logo=typescript&logoColor=007acc)
-![React](https://img.shields.io/badge/-React-61DBFB?style=for-the-badge&labelColor=black&logo=react&logoColor=61DBFB)
-![Nodejs](https://img.shields.io/badge/Nodejs-3C873A?style=for-the-badge&labelColor=black&logo=node.js&logoColor=3C873A)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
-![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![SASS Badge](https://img.shields.io/badge/Sass-CC6699?style=for-the-badge&logo=sass&logoColor=white)
-![Ant-Design](https://img.shields.io/badge/AntDesign-0170FE?style=for-the-badge&logo=antdesign&logoColor=white)
-![Tailwind](https://img.shields.io/badge/Tailwind_CSS-092749?style=for-the-badge&logo=tailwindcss&logoColor=06B6D4&labelColor=000000)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white)
-![Markdown](https://img.shields.io/badge/Markdown-000000?style=for-the-badge&logo=markdown&logoColor=white)
-![Redux](https://img.shields.io/badge/Redux-593D88?style=for-the-badge&logo=redux&logoColor=white)
-![React Query](https://img.shields.io/badge/-React_Query-FF4154?style=for-the-badge&logo=react%20query&logoColor=white)
-![VSCode](https://img.shields.io/badge/Visual_Studio-0078d7?style=for-the-badge&logo=visual%20studio&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Static Badge](https://img.shields.io/badge/MUI-000?style=for-the-badge&logo=MUI&logoColor=white&labelColor=blue&color=black)
-![Static Badge](https://img.shields.io/badge/PASTMAN-000?style=for-the-badge&logo=postman&logoColor=blue&labelColor=white&color=black)
-![Static Badge](https://img.shields.io/badge/JEST-000?style=for-the-badge&logo=jest&logoColor=red&labelColor=black&color=green)
-![Static Badge](https://img.shields.io/badge/cypress-000?style=for-the-badge&logo=cypress&logoColor=white&labelColor=black&color=green)
-
-
-<br/>
-<p align="left">
-  <a href="https://github.com/osama-maree?tab=repositories" target="_blank"><img alt="All Repositories" title="All Repositories" src="https://img.shields.io/badge/-All%20Repos-2962FF?style=for-the-badge&logo=koding&logoColor=white"/></a>
-</p>
-
-<br/>
-<hr/>
-<br/>
+### GitHub stats
 
 <p align="center">
-  <a href="https://github.com/osama-maree">
-    <img src="https://github-readme-streak-stats.herokuapp.com/?user=osama-maree&theme=radical&border=7F3FBF&background=0D1117" alt="Osama Maree GitHub streak"/>
-  </a>
+  <img src="https://streak-stats.demolab.com/?user=osama-maree&theme=github-dark-blue&hide_border=true" alt="GitHub streak" height="165"/>
 </p>
-
 <p align="center">
-  <a href="https://github.com/osama-maree">
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=osama-maree&theme=radical" alt="Osama Maree GitHub Contribution"/>
-  </a>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=osama-maree&theme=github_dark" alt="GitHub stats" height="165"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=osama-maree&theme=github_dark" alt="Most used languages" height="165"/>
 </p>
-
-<a> 
-    <a href="https://github.com/osama-maree"><img alt="Osama Maree Github Stats" src="https://denvercoder1-github-readme-stats.vercel.app/api?username=osama-maree&show_icons=true&count_private=true&theme=react&border_color=7F3FBF&bg_color=0D1117&title_color=F85D7F&icon_color=F8D866" height="192px" width="49.5%"/></a>
-  <a href="https://github.com/osama-maree"><img alt="Osama Maree Top Languages" src="https://denvercoder1-github-readme-stats.vercel.app/api/top-langs/?username=osama-maree&langs_count=8&layout=compact&theme=react&border_color=7F3FBF&bg_color=0D1117&title_color=F85D7F&icon_color=F8D866" height="192px" width="49.5%"/></a>
-  <br/>
-</a>
-
-<br/>
-
-![Osama Maree Graph](https://github-readme-activity-graph.vercel.app/graph?username=osama-maree&custom_title=Osama%20Maree%20GitHub%20Activity%20Graph&bg_color=0D1117&color=7F3FBF&line=7F3FBF&point=7F3FBF&area_color=FFFFFF&title_color=FFFFFF&area=true)
