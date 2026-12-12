@@ -20,7 +20,7 @@
 
 ### About me
 
-- 💻 **Software Engineer** since 2024, building full-stack features with **React, TypeScript, Node.js and Python**.
+- 💻 **Software Engineer at [Foothill Technology Solutions](https://github.com/FoothillSolutions)** since 2024, building full-stack features with **React, TypeScript, Node.js and Python**.
 - 🤖 I build **Model Context Protocol (MCP)** integrations and **agentic workflows**, such as one that turns Jira tickets into implementation plans.
 - ✅ I write **unit, E2E (Cypress) and REST API tests**, and keep them running in **CI/CD**.
 - 🎥 I teach data structures, OOP, design patterns and algorithms in Arabic on [my YouTube channel](https://www.youtube.com/@osamamaree).
@@ -59,7 +59,7 @@ SOLID · OOP · Design patterns · Data structures and algorithms
 | Project | What it is | Stack |
 | --- | --- | --- |
 | [**agent-egress-gateway**](https://github.com/osama-maree/agent-egress-gateway) | AI agent code runs in a sandbox with no network and no secrets. A gateway checks every outgoing request against an allowlist and adds the credential itself, so the agent can use GitHub and an MCP server without ever seeing the keys. | Python, FastAPI, aiohttp, MCP, LangGraph, React, TypeScript, Docker, Cypress |
-| [**Travel and Accommodation Booking Platform**](https://github.com/osama-maree/Travel-and-Accommodation-Booking-Platform) | Hotel search and booking with separate user and admin areas, organized by feature, with routes guarded by role. My final project from my frontend internship. | React, TypeScript, Redux Toolkit, TanStack Query, MUI, Formik |
+| [**Travel and Accommodation Booking Platform**](https://github.com/osama-maree/Travel-and-Accommodation-Booking-Platform) | Hotel search and booking with separate user and admin areas, organized by feature, with routes guarded by role. My final project from the Foothill frontend internship. | React, TypeScript, Redux Toolkit, TanStack Query, MUI, Formik |
 | [**Palestinian Land Registry (Tabou)**](https://github.com/osama-maree/graduation-project) | Graduation project (team): a web platform where citizens submit and track land transactions, and employees and admins process them. | React, Redux Toolkit, MUI, Node.js, Express, MongoDB |
 | [**Bank Management REST API**](https://github.com/osama-maree/Api-Bank) | Banking API with JWT authentication, role-based access for three roles, validation and pagination. | Node.js, Express, MongoDB |
 
