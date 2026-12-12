@@ -1,8 +1,8 @@
 <h1 align="center">Hi, I'm Osama Maree 👋</h1>
 
 <p align="center">
-  <b>Software QA Engineer · Test Automation · AI Tooling (MCP)</b><br/>
-  I build test automation that teams can trust, and the tooling that connects AI models to real systems.
+  <b>Software Engineer · Full-stack web apps · AI tooling (MCP)</b><br/>
+  I build full-stack web apps and tools for AI agents, and I test what I ship.
 </p>
 
 <p align="center">
@@ -20,9 +20,9 @@
 
 ### About me
 
-- 🧪 **Software Engineer at [Foothill Technology Solutions](https://github.com/FoothillSolutions)** since 2024, working on QA, test automation and frontend.
-- ✅ I write **E2E tests with Cypress and TypeScript**, automate **REST API tests**, and keep regression suites running in **CI/CD**.
-- 🤖 I build **Model Context Protocol (MCP)** integrations and AI workflows, such as one that turns Jira tickets into implementation plans.
+- 💻 **Software Engineer** since 2024, building full-stack features with **React, TypeScript, Node.js and Python**.
+- 🤖 I build **Model Context Protocol (MCP)** integrations and **agentic workflows**, such as one that turns Jira tickets into implementation plans.
+- ✅ I write **unit, E2E (Cypress) and REST API tests**, and keep them running in **CI/CD**.
 - 🎥 I teach data structures, OOP, design patterns and algorithms in Arabic on [my YouTube channel](https://www.youtube.com/@osamamaree).
 - 🎓 B.Sc. in Computer Systems Engineering from Palestine Technical University – Kadoorie.
 - 📍 Based in Salfeet, Palestine. I speak Arabic and English.
@@ -32,29 +32,34 @@
 **Languages**<br/>
 <img src="https://skillicons.dev/icons?i=ts,js,py,java,cpp" alt="TypeScript, JavaScript, Python, Java, C++"/>
 
-**Testing and QA**<br/>
-<img src="https://skillicons.dev/icons?i=cypress,jest,postman" alt="Cypress, Jest, Postman"/>
-
 **Frontend**<br/>
-<img src="https://skillicons.dev/icons?i=react,redux,mui,tailwind,bootstrap,html,css" alt="React, Redux, MUI, Tailwind, Bootstrap, HTML, CSS"/>
+<img src="https://skillicons.dev/icons?i=react,nextjs,redux,mui,tailwind,bootstrap,html,css" alt="React, Next.js, Redux, MUI, Tailwind, Bootstrap, HTML, CSS"/>
+<img src="https://img.shields.io/badge/TanStack_Query-FF4154?style=for-the-badge&logo=reactquery&logoColor=white" alt="TanStack Query"/>
 
 **Backend and data**<br/>
 <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,graphql,mongodb,sequelize" alt="Node.js, Express, FastAPI, GraphQL, MongoDB, Sequelize"/>
 
+**AI**<br/>
+<img src="https://img.shields.io/badge/Model_Context_Protocol-000000?style=for-the-badge&logoColor=white" alt="Model Context Protocol"/>
+<img src="https://img.shields.io/badge/Agentic_workflows-1F2937?style=for-the-badge" alt="Agentic workflows"/>
+<img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangGraph"/>
+<img src="https://img.shields.io/badge/Prompt_Engineering-6B46C1?style=for-the-badge" alt="Prompt Engineering"/>
+
+**Testing**<br/>
+<img src="https://skillicons.dev/icons?i=jest,cypress,postman" alt="Jest, Cypress, Postman"/>
+
 **Tools and DevOps**<br/>
 <img src="https://skillicons.dev/icons?i=git,github,githubactions,docker,vercel,vscode" alt="Git, GitHub, GitHub Actions, Docker, Vercel, VS Code"/>
 
-**AI**<br/>
-<img src="https://img.shields.io/badge/Model_Context_Protocol-000000?style=for-the-badge&logoColor=white" alt="Model Context Protocol"/>
-<img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangGraph"/>
-<img src="https://img.shields.io/badge/Prompt_Engineering-6B46C1?style=for-the-badge" alt="Prompt Engineering"/>
+**Principles**<br/>
+SOLID · OOP · Design patterns · Data structures and algorithms
 
 ### Featured projects
 
 | Project | What it is | Stack |
 | --- | --- | --- |
 | [**agent-egress-gateway**](https://github.com/osama-maree/agent-egress-gateway) | AI agent code runs in a sandbox with no network and no secrets. A gateway checks every outgoing request against an allowlist and adds the credential itself, so the agent can use GitHub and an MCP server without ever seeing the keys. | Python, FastAPI, aiohttp, MCP, LangGraph, React, TypeScript, Docker, Cypress |
-| [**Travel and Accommodation Booking Platform**](https://github.com/osama-maree/Travel-and-Accommodation-Booking-Platform) | Hotel search and booking app with separate user and admin flows. My final project from the Foothill internship. | React, TypeScript |
+| [**Travel and Accommodation Booking Platform**](https://github.com/osama-maree/Travel-and-Accommodation-Booking-Platform) | Hotel search and booking with separate user and admin areas, organized by feature, with routes guarded by role. My final project from my frontend internship. | React, TypeScript, Redux Toolkit, TanStack Query, MUI, Formik |
 | [**Palestinian Land Registry (Tabou)**](https://github.com/osama-maree/graduation-project) | Graduation project (team): a web platform where citizens submit and track land transactions, and employees and admins process them. | React, Redux Toolkit, MUI, Node.js, Express, MongoDB |
 | [**Bank Management REST API**](https://github.com/osama-maree/Api-Bank) | Banking API with JWT authentication, role-based access for three roles, validation and pagination. | Node.js, Express, MongoDB |
 
