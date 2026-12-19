@@ -20,7 +20,7 @@
 
 ### About me
 
-- 💻 **Software Engineer at [Foothill Technology Solutions](https://github.com/FoothillSolutions)** since 2024, building full-stack features with **React, TypeScript, Node.js and Python**.
+- 💻 **Software Engineer** with 3+ years of full-stack work in **React, TypeScript, Node.js and Python** (most recently at [Foothill Technology Solutions](https://github.com/FoothillSolutions), Jun 2024 – Dec 2026).
 - 🤖 I build **Model Context Protocol (MCP)** integrations and **agentic workflows**, such as one that turns Jira tickets into implementation plans.
 - ✅ I write **unit, E2E (Cypress) and REST API tests**, and keep them running in **CI/CD**.
 - 🎥 I teach data structures, OOP, design patterns and algorithms in Arabic on [my YouTube channel](https://www.youtube.com/@osamamaree).
